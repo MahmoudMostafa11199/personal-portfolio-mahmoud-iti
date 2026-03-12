@@ -75,7 +75,8 @@ footer {
     height: 250px;
   }
 
-  form.w-50 {
+  form.w-50,
+  .container > .w-50 {
     width: 75% !important;
   }
 
