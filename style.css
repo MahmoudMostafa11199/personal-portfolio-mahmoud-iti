@@ -74,6 +74,14 @@ footer {
   .work-img {
     height: 250px;
   }
+
+  form.w-50 {
+    width: 75% !important;
+  }
+
+  #case-studies .col-12 {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  }
 }
 @media screen and (max-width: 500px) {
   .profile-bio {
