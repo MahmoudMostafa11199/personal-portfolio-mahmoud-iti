@@ -1,0 +1,89 @@
+:root {
+  --primary-color: #3f8e00;
+  --primary-color-hover: #336f01;
+
+  --secondary-color: #2ab090;
+  --secondary-color-hover: #1c8e73;
+}
+
+.btn-custom-primary {
+  color: #fff;
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+.btn-custom-primary:hover {
+  color: #fff;
+  background-color: var(--primary-color-hover);
+  border-color: var(--primary-color);
+}
+
+.text-custom-secondary {
+  color: var(--secondary-color);
+}
+
+.btn-custom-secondary {
+  background-color: var(--secondary-color);
+}
+.btn-custom-secondary:hover {
+  background-color: var(--secondary-color-hover);
+}
+
+.logo {
+  width: 10rem;
+}
+
+.landing {
+  min-height: calc(100vh - 59px);
+  background-color: #080808;
+}
+
+.profile__img {
+  width: 100%;
+  max-width: 25rem;
+  height: 25rem;
+  object-fit: cover;
+  object-position: top;
+}
+
+.work-img {
+  width: 100%;
+  object-fit: cover;
+  height: 350px;
+}
+
+.testimonials,
+footer {
+  background-color: #080808;
+}
+
+.client-img {
+  height: 3rem;
+}
+
+/* Query */
+@media screen and (max-width: 760px) {
+  a.btn-custom-primary {
+    font-size: 16px;
+  }
+
+  .profile__img {
+    max-width: 20rem;
+    height: 20rem;
+  }
+
+  .work-img {
+    height: 250px;
+  }
+}
+@media screen and (max-width: 500px) {
+  .profile-bio {
+    font-size: 14px;
+  }
+  .profile__img {
+    max-width: 15rem;
+    height: 15rem;
+  }
+  .copyright {
+    font-size: 14px;
+  }
+}
